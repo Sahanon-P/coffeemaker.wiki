@@ -1,1 +1,2 @@
-Coffee Maker's RTM
+|Requirements | Description | Test case ID | Status |
+|-------------|-------------|--------------|--------| 
