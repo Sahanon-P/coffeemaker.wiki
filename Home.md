@@ -1,4 +1,4 @@
-## Welcome to Coffee Maker's wiki
+Welcome to Coffee Maker's wiki
 
 [[List of tests]]
 
