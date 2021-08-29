@@ -1,17 +1,19 @@
-List of tests
-1. Test add inventory
+## List of tests
 
-2. Test add recipe
-
-3. Test check inventory
-
-4. Test delete recipe
-
-5. Test edit recipe
-
-6. Test get recipe for name
-
-7. Test get recipe
-
-8. Test make coffee
+|     ID      |     Name    |
+| ----------- | ----------- |
+| TC01 | testAddInventory | 
+| TC02 | testAddInventoryException |
+| TC03 | testCheckInventory |
+| TC04 | testMakeCoffee |
+| TC05 | testMakeCoffeeWithInsufficientAmount |
+| TC06 | testMakeCoffeeWithExactAmount |
+| TC07 | testAddThreeRecipe |
+| TC08 | testAddExceedAmountOfRecipe |
+| TC09 | testAddExistingRecipe |
+| TC10 | testDeleteExistingRecipe |
+| TC11 | testDeleteUnexistingRecipe|
+| TC12 | testEditRecipe |
+| TC13 | testEditUnexistingRecipe |
+| TC14 | testInventoryAfterPurchased |
 
