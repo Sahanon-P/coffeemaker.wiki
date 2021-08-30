@@ -40,4 +40,10 @@ money will be returned if there is not enough inventory to make the beverage.
 
 |Requirements | Test case ID | Status |
 |-------------|--------------|--------| 
-| Add recipe | 
+| Add a Recipe | TC07, TC08 | TC07: Passed, TC08: Failed |
+| Delete a Recipe | TC10, TC11 | TC10: Passed, TC11: Passed |
+| Edit a Recipe | TC12, TC13 | TC12: Passed, TC13: Failed |
+| Add Inventory | TC01, TC02 | TC01: Failed, TC02: Passed |
+| Check Inventory | TC03 | TC03: Passed |
+| Purchased Beverage | TC04, TC05, TC06, TC14 | TC04: Passed, TC05: Passed, TC06: Passed, TC14: Failed |
+  
