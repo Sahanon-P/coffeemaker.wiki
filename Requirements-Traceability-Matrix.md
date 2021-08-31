@@ -36,7 +36,7 @@ purchase a beverage if they do not deposit enough money into the CoffeeMaker. A 
 money will be returned if there is not enough inventory to make the beverage.
 
 
-
+## Status Chart
 
 |Requirements | Test case ID | Status |
 |-------------|--------------|--------| 
