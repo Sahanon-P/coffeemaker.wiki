@@ -40,10 +40,11 @@ money will be returned if there is not enough inventory to make the beverage.
 
 |Requirements | Test case ID | Status |
 |-------------|--------------|--------| 
-| Add a Recipe | TC07, TC08 | TC07: Passed, TC08: **Failed** |
-| Delete a Recipe | TC10, TC11 | TC10: Passed, TC11: Passed |
-| Edit a Recipe | TC12, TC13 | TC12: Passed, TC13: **Failed** |
-| Add Inventory | TC01, TC02 | TC01: **Failed**, TC02: Passed |
-| Check Inventory | TC03 | TC03: Passed |
-| Purchased Beverage | TC04, TC05, TC06, TC14 | TC04: Passed, TC05: Passed, TC06: Passed, TC14: **Failed** |
+| Add a Recipe | TC19 - TC21 | TC19: Passed, TC20: **Failed**, TC21: Passed |
+| Delete a Recipe | TC22 - TC23 | TC22: Passed, TC23: Passed |
+| Edit a Recipe | TC24 - TC25 | TC24: **Failed**, TC25: Passed |
+| Add Inventory | TC01 - TC09 | TC01: **Failed**, TC02: Passed, TC03: Passed, TC04: Passed, TC05: Passed, TC06: Passed, TC07: Passed, TC08: **Failed**, TC09: Passed|
+| Check Inventory | TC10 | TC10: Passed |
+| Purchased Beverage | TC11 - TC18, TC26 | TC11: Passed, TC12: Passed, TC13: Passed, TC14: Passed, TC15: Passed, TC16: Passed, TC17: Passed,         TC18: Passed, TC19: Passed, TC26: **Failed** |
   
+> **Passed** : 26 | **Failed** : 5 | **Success Rate** 80% 
